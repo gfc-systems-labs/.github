@@ -1,5 +1,5 @@
 <p align="left">
-  <img width="210" height="180" alt="logotipo_sm" src="https://github.com/user-attachments/assets/a88fe1e9-cb1d-4cb0-8262-ea9f280b7f42" />
+  <img width="210" height="180" alt="logotipo_sm" src="https://github.com/user-attachments/assets/70ddaa92-f14b-4c8d-9e22-a664e205c50d" />
 </p>
 
 # GFC Systems Labs 
